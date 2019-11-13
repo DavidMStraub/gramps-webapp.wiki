@@ -14,7 +14,7 @@ export AWS_SECRET_ACCESS_KEY=my_secret
 To upload all media objects in a database, use the following command:
 
 ```bash
-gramps_webapp -O 'My Family Tree' s3 --bucket my_bucket_name
+python3 -m gramps_webapp app -O 'My Family Tree' s3 --bucket my_bucket_name upload
 ```
 
 The bucket will be created if it doesn't exist yet. Repeating this command at a later stage will upload only new media objects.
