@@ -1,4 +1,4 @@
-To manage multiple users having access to the family tree, the app offers the possibility to manage them in a separate SQL database. Thanks to [SQLAlchemy](https://www.sqlalchemy.org/), this can be a simple SQLite database file or any other supported engine.
+To deal with multiple users having access to the family tree, the app offers the possibility to manage them in a separate SQL database. Thanks to [SQLAlchemy](https://www.sqlalchemy.org/), this can be a simple SQLite database file or any other supported engine.
 
 The command line interface provides convenient functions to create the database, add, delete, or modify users.
 
