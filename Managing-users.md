@@ -14,7 +14,8 @@ export GRAMPS_USER_DB_URI=sqlite:////home/myuser/gramps_users.sqlite
 
 To add a user and create the database if it doesn't exist yet, use
 ```bash
-python3 -m gramps_webapp user sqlite:////home/myuser/gramps_users.sqlite add new_username new_password
+python3 -m gramps_webapp user ${GRAMPS_USER_DB_URI} \
+  add new_username new_password
 ```
 The password will only be stored in salted and hashed form in the database.
 
@@ -22,5 +23,6 @@ The password will only be stored in salted and hashed form in the database.
 
 To delete an existing user, 
 ```bash
-python3 -m gramps_webapp user sqlite:////home/myuser/gramps_users.sqlite delete username
+python3 -m gramps_webapp user ${GRAMPS_USER_DB_URI} \
+  delete username
 ```
