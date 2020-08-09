@@ -1,1 +1,1 @@
-Welcome to the gramps-webapp wiki!
+See individual wiki pages for documentation.
